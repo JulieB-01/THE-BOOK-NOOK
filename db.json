@@ -1,0 +1,64 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Half of a Yellow Sun",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "id": 2,
+      "title": "Purple Hibiscus",
+      "author": "Chimamanda Ngozi Adichie"
+    },
+    {
+      "id": 3,
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "id": 4,
+      "title": "A Thousand Splendid Suns",
+      "author": "Khaled Hosseini"
+    },
+    {
+      "id": 5,
+      "title": "If Tomorrow Comes",
+      "author": "Sidney Sheldon"
+    },
+    {
+      "id": 6,
+      "title": "Master of the Game",
+      "author": "Sidney Sheldon"
+    },
+    {
+      "id": 7,
+      "title": "A Little Life",
+      "author": "Hanya Yanagihara"
+    },
+    {
+      "id": 8,
+      "title": "The People in the Trees",
+      "author": "Hanya Yanagihara"
+    },
+    {
+      "id": 9,
+      "title": "The Third Rule of Time Travel",
+      "author": "Biko Zulu"
+    },
+    {
+      "id": 10,
+      "title": "Never Leave the Dogs Behind",
+      "author": "Biko Zulu"
+    },
+    {
+      "id": 11,
+      "title": "The Quiet Violence of Dreams",
+      "author": "K. Sello Duiker"
+    },
+    {
+      "id": 12,
+      "title": "Thirteen Cents",
+      "author": "K. Sello Duiker"
+    }
+  ]
+}
