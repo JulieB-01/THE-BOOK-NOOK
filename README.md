@@ -1,18 +1,27 @@
-# React + Vite
+## THE BOOK NOOOK
+* The Book Nook is a library/bookshop. This app is an administrator portal that allows users to see the books in stock, add a new book, delete a book, search for and edit book details.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Tools and resources
+* Text editor eg VS Code
+* Version Control (Github)
+* Developer tools
+* React + Vite
+* Endpoint; http://localhost:3000/books
 
-Currently, two official plugins are available:
+### Process
+* The parent component, App.jsx stores state for books and search results.  Through clients side routing, it returns 3 pages, the Homepage, Productpage and Form page. <Link></Link> allows navigation between pages without a re-render. Functions to fetch books from the server, add,delete,and edit books are initialized at App.jsx.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- The home page contains a general introductory statement. 
 
-## React Compiler
+- The form page allows input of new book details, utilizing POST method in submisssion.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- The product page is the main catalogue page, displaying the differnt books fetchd, and with a search form for dynamically searching for a book.
 
-## Expanding the ESLint configuration
+### Styling
+- Apply relevant styling using CSS, implementing a responsive design for various screen sizes.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Document and Maintain
+- Add project to github. Commit and push further changes.
 
-Endpoint; http://localhost:3001/books
+
+
